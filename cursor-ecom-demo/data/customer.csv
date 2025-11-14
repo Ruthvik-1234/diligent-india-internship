@@ -1,0 +1,6 @@
+"id,name,email,phone,city"
+"1,Customer1,customer1@example.com,9876543210,Bangalore"
+"2,Customer2,customer2@example.com,9123456780,Delhi"
+"3,Customer3,customer3@example.com,9988776655,Mumbai"
+"4,Customer4,customer4@example.com,9876501234,Chennai"
+"5,Customer5,customer5@example.com,9345678901,Kolkata"
