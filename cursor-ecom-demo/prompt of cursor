@@ -1,0 +1,45 @@
+1.prompt to generate synthetic ecom data (around 5 files) 
+
+1. customers.csv  
+   Fields: customer_id, name, email, phone, signup_date, city, state, country
+
+2. products.csv  
+   Fields: product_id, name, category, price, stock_quantity
+
+3. orders.csv  
+   Fields: order_id, customer_id, order_date, total_amount, payment_method, order_status
+
+4. order_items.csv  
+   Fields: order_item_id, order_id, product_id, quantity, unit_price, subtotal
+
+5. payments.csv  
+   Fields: payment_id, order_id, amount, payment_date, payment_status, transaction_id
+
+Rules:
+- Generate at least *200 customers, **150 products, **500 orders*, and matching order_items & payments.
+- Keep IDs consistent across the files.
+- Use realistic values (cities, category types, order statuses, etc.)
+- Output each dataset separately as downloadable CSV blocks.
+
+
+2.write a prompt to ingest the code into a database sqlite.
+  Requirements:
+- Create tables with appropriate data types.
+- If tables already exist, drop and recreate them.
+- Validate foreign key relationships.
+- Insert the CSV data into the SQLite tables.
+- Print "Data Ingestion Successful".
+
+Provide the full runnable Python script.
+
+3.finally (sql),write a prompt to generate a query that joins multiple tables and generate an output.
+  Goal:
+Generate a report showing:
+customer_name, city, order_id, order_date, product_name, quantity, unit_price, 
+subtotal, payment_status, payment_date, total_amount.
+
+Requirements:
+- Use proper JOINs across all tables.
+- Order results by order_date DESC.
+- Only include orders where payment_status = 'Completed'.
+- Provide the final SQL query only.
